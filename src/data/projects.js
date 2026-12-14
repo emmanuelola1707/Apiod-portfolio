@@ -54,6 +54,15 @@ const projects = [
     thumbnail: "",
     videoUrl: "/videos/apiod-3.mp4",
   },
+  {
+    id: 6,
+    title: "Video Project 06",
+    category: "VIDEO EDITING",
+    description: "Completed video editing project by APIOD Visuals.",
+    role: "Video Editing",
+    thumbnail: "",
+    videoUrl: "/videos/apiod-9.mp4",
+  },
 ];
 
 export default projects;
